@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Alarm App</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <div class="alarm-app">
+    <h1>⏰ Alarm App</h1>
+
+    <div class="clock" id="currentTime">00:00:00</div>
+
+    <div class="set-alarm">
+      <select id="hour">
+        <option value="">HH</option>
+      </select>
+
+      <select id="minute">
+        <option value="">MM</option>
+      </select>
+
+      <select id="ampm">
+        <option value="AM">AM</option>
+        <option value="PM">PM</option>
+      </select>
+    </div>
+
+    <input type="file" id="audioInput" accept="audio/*">
+
+    <button id="setAlarmBtn">Set Alarm</button>
+    <button id="stopAlarmBtn">Stop Alarm</button>
+  </div>
+
+  <script src="./custom.js"></script>
+</body>
+</html>
